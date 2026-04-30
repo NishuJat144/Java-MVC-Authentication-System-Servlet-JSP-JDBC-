@@ -13,7 +13,7 @@ public class Db_Connect
 			Class.forName("com.mysql.cj.jdbc.Driver");
 			
 //			Create DB Connection
-		    con = DriverManager.getConnection("jdbc:mysql://localhost:3306/mvc" ,"root" ,"Nishu@jaat144");
+		    con = DriverManager.getConnection("jdbc:mysql://localhost:3306/mvc" ,"root" ,"yourdbpassword");
 			
 //			SQL 
 			
