@@ -1,0 +1,40 @@
+# Java
+*.class
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Build
+bin/
+build/
+target/
+
+# Tomcat
+*.war
+
+# Config (IMPORTANT)
+*.properties
+.env
+
+# Temp
+*.tmp
+*.swp
+
+# Node modules (if used)
+node_modules/
